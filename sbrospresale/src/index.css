@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .hero-shadow {
+    text-shadow: 2px 2px 1px rgba(0, 0, 0, 1);
+  }
+  
+  .hero-shadow-lg {
+    text-shadow: 3px 3px 1px rgba(0, 0, 0, 1);
+  }
+  
+  .hero-shadow-xl {
+    text-shadow: 4px 4px 1px rgba(0, 0, 0, 1);
+  }
+  
+  .hero-shadow-reverse {
+    text-shadow: -4px -4px 1px rgba(0, 0, 0, 1);
+  }
+  
+  /* Iframe-specific styles */
+  .iframe-mode {
+    overflow-x: hidden;
+  }
+  
+  .iframe-embedded {
+    /* Remove sticky positioning in iframe for better compatibility */
+  }
+  
+  .iframe-embedded nav {
+    position: relative !important;
+    top: auto !important;
+  }
+  
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Tab Navigation Specific Styles */
+  .tab-navigation {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+  }
+  
+  /* Focus styles for accessibility */
+  .touch-target:focus {
+    outline: 2px solid #f97316;
+    outline-offset: 2px;
+  }
+  
+  /* Active tab indicator enhancement for mobile */
+  @media (max-width: 640px) {
+    .tab-active-indicator {
+      border-bottom-width: 3px;
+    }
+  }
+  
+  /* Scrolling animation for the text bar */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .animate-scroll {
+    animation: scroll 40s linear infinite;
+  }
+}
